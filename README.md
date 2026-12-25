@@ -1,2 +1,7 @@
-# re1-coop-releases
-Release files for the RE1 HD Remaster co-op mod (the kit + the signed update lists the mod reads)
+# RE1 HD Co-op Mod
+
+## Download it on our Discord: https://discord.gg/smexy
+
+Already playing? Use the UPDATES screen in the game.
+
+The files in this repo are for the mod's auto-updater.
